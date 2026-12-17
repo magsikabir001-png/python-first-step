@@ -1,0 +1,1 @@
+print("hello my name is muhammad kabir i am student in mehran university of engineering and technology i am studying software engineering ")
